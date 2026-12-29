@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportAI | Customer Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <h2>SupportAI</h2>
+        </div>
+
+        <p class="menu-label">SUPPORT CATEGORIES</p>
+
+        <button class="category" data-message="I need help with my food order.">
+            🍔 Food Orders
+        </button>
+
+        <button class="category" data-message="I have a payment-related issue.">
+            💳 Payments
+        </button>
+
+        <button class="category" data-message="I need help with a refund.">
+            💰 Refunds
+        </button>
+
+        <button class="category" data-message="I want to cancel my order.">
+            ❌ Cancellations
+        </button>
+
+        <div class="sidebar-footer">
+            <span class="online-dot"></span>
+            Groq AI Connected
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <h3>Customer Support Assistant</h3>
+                <p>Your AI-powered support companion</p>
+            </div>
+            <span class="status">● Online</span>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome">
+                <div class="welcome-icon">✦</div>
+                <h1>How can I help you today?</h1>
+                <p>Ask me anything about your food orders, payments or refunds.</p>
+
+                <div class="suggestions">
+                    <button class="suggestion"
+                            data-message="My payment was deducted but my order was not confirmed.">
+                        Payment deducted, order not confirmed
+                    </button>
+
+                    <button class="suggestion"
+                            data-message="My food delivery is delayed. What should I do?">
+                        My delivery is delayed
+                    </button>
+
+                    <button class="suggestion"
+                            data-message="How can I request a refund for my cancelled order?">
+                        How do I get a refund?
+                    </button>
+
+                    <button class="suggestion"
+                            data-message="I received the wrong food item.">
+                        I received the wrong item
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <div class="input-section">
+            <div class="input-box">
+                <textarea
+                        id="messageInput"
+                        placeholder="Describe your issue here..."
+                        rows="1"></textarea>
+
+                <button id="sendButton" title="Send message">➤</button>
+            </div>
+            <p class="disclaimer">
+                AI responses may not always be accurate. Do not share passwords or payment credentials.
+            </p>
+        </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
